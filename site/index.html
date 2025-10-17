@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Auto Site</title>
+
+</head>
+<body class="container py-4">
+  <h1>Auto Site</h1>
+  <div id="app"></div>
+
+  <div id="github-status" aria-live="polite" class="visually-hidden"></div>
+  <div id="github-created-at"></div>
+  <div id="github-account-age"></div>
+
+  <div id="markdown-tabs">
+    <button type="button" data-target="#markdown-output">HTML</button>
+    <button type="button" data-target="#markdown-source">Markdown</button>
+  </div>
+  <div id="markdown-source-label"></div>
+  <div id="markdown-output"></div>
+  <pre id="markdown-source"></pre>
+  <span id="markdown-word-count"></span>
+
+  <select id="region-filter"></select>
+  <div id="total-sales" data-region=""></div>
+  <table id="product-sales"><tbody></tbody></table>
+  <div id="total-currency"></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
